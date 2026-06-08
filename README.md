@@ -243,6 +243,7 @@ Once you're comfortable with the basics, explore the full list below. Every reso
 - **[beta]** [mercury](https://github.com/hxsteric/mercury) by [hxsteric](https://github.com/hxsteric) — Multi-chain blockchain cash flow analyzer with a WebGL dashboard. On-chain forensics and flow visualization.
 - **[experimental]** [hermes-research-agent](https://github.com/Aum08Desai/hermes-research-agent) by [Aum08Desai](https://github.com/Aum08Desai) — Autonomous LLM research agent. Handles literature review, hypothesis generation, and experiment design end-to-end.
 
+- **[production]** [TWZRD Agent Intel](https://intel.twzrd.xyz) by [twzrd-sol](https://github.com/twzrd-sol) — Trust scoring MCP server for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP tools: `score_agent(wallet)` and `preflight_check(wallet)`. Config: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 <br>
 
 ## Forks & Derivatives
